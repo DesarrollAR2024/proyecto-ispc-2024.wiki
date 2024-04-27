@@ -1,14 +1,18 @@
 Preguntas iniciales
 ¿Sigue funcional?
+
 Si, siguen funcionales, tanto la página web como la aplicación móvil
 
 ¿Se carga en el servidor?
+
 Ambas aplicaciones se cargan en local
 
 ¿Tiene vinculación con la móvil de alguna manera, o desde la móvil alguna pantalla para que pueda visitar la web?
+
 No, esa es una de las mejoras que vamos a implementar
 
 ¿Qué funcionalidad como mejora superadora podrían agregar en ambas aplicaciones?
+
 * Vinculación total (agregaremos una sección donde los usuarios podrán conocer la aplicación móvil de Juego de Trivia Game Mate que conecte a la app Store para que descarguen la misma), 
 * Congruencia de estilos, 
 * Publicidad de los productos ofrecidos en el E-commerce del Sitio web en la aplicación móvil que aparecerá mientras el usuario se encuentra jugando, 
