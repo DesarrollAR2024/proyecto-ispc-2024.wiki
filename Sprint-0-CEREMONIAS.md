@@ -17,4 +17,36 @@ Estas reuniones diarias permitieron una comunicación constante y la identificac
 
 ## Sprint Review :shipit:
 
+03/05: Nos reunimos todos los miembros del equipo mediante videoconferencia para realizar la respectiva Ceremonia.
+
+1. Revisamos la visión del producto
+
+Esto nos permitió conocer el objetivo principal, las soluciones que va a aportar a los clientes y el valor que les va a proporcionar.
+
+2. Sprint Goal y resumen de la evolución del sprint
+
+Hablamos del incremento de producto que se ha trabajado y si se cumplió con el Goal de este Sprint
+
+3. Revisión del release plan
+
+Quedamos de acuerdo en la forma de trabajo y comunicación para futuros Sprints
+
 ## Sprint Retrospective :interrobang:
+
+"Lo que salió bien" 👍
+
+Preguntas abiertas de respuesta
+
+¿Qué salió bien?
+
+Comunicación, compañerismo, organización
+
+¿Qué no salió tan bien?
+
+Nada en este Sprint
+
+¿Cómo podemos mejorarnos a nosotros mismos?
+
+Organización de tiempos 
+
+En este Sprint incluso se adelantaron tareas correspondientes al Sprint 1, el equipo esta muy motivado a seguir en el proceso. :heart_eyes:
