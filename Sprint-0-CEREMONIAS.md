@@ -17,7 +17,7 @@ Estas reuniones diarias permitieron una comunicación constante y la identificac
 
 ## Sprint Review :shipit:
 
-03/05: Nos reunimos todos los miembros del equipo mediante videoconferencia para realizar la respectiva Ceremonia.
+26/04: Nos reunimos todos los miembros del equipo mediante videoconferencia para realizar la respectiva Ceremonia.
 
 1. Revisamos la visión del producto
 
