@@ -1,0 +1,1 @@
+10/05: Nos reunimos todos los miembros del equipo mediante videoconferencia para realizar la respectiva Ceremonia.
