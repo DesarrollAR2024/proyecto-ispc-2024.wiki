@@ -10,4 +10,4 @@ La ejecución de estas pruebas es una de las partes más críticas de las prueba
 
 El informe de resumen de pruebas estara disponible en formato excel dentro de la carpeta Testing en el actual repositorio.
 
-QA asignados para el Testing del Sitio Web Game Mate: Triana Devia y Matias.
+QA asignados para el Testing del Sitio Web Game Mate: Triana Devia y Matias Pedraza.
