@@ -10,4 +10,7 @@ La ejecución de estas pruebas es una de las partes más críticas de las prueba
 
 El informe de resumen de pruebas estara disponible en formato excel dentro de la carpeta Testing en el actual repositorio.
 
+LINK DEL RESUMEN DE CASOS DE PRUEBA FORMATO EXCEL:
+https://github.com/DesarrollAR2024/proyecto-ispc-2024/tree/main/Testing
+
 QA asignados para el Testing del Sitio Web Game Mate: Triana Devia y Matias Pedraza.
