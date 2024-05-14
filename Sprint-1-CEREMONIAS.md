@@ -15,6 +15,9 @@ Nos comunicamos por WhatsApp para ver como íbamos avanzando con las tareas asig
 ### Daily meeting: 08/05/24 al 09/05/24:
 Se resolvieron diferentes problemas de linkeo de botones que no llevaban a ningún lado. Se revisaron los productos de la tienda y se actualizaron los precios de los mismos.
 
+### Daily meeting: 11/05/24:
+Se comunican los errores encontrados por el equipo de Testing para poder solucionarlos a tiempo.
+
 ### Daily meeting: 13/05/24:
 Se agrego la opción de ingresar cupones de descuento en la tienda, también se modifico la pagina de nosotros incluyendo capturas de pantalla de la aplicación móvil como así también el link de download de la APK.
 
