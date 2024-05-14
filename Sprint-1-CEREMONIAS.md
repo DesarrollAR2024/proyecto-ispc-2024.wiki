@@ -7,7 +7,7 @@ Durante la reunión, se revisaron detalladamente los requisitos y objetivos del 
 
 Cada miembro del equipo se comprometió con tareas específicas relacionadas con estas mejoras, asegurando una distribución equitativa de responsabilidades y un avance eficiente en el proyecto.
 
-## Daily meetings Sprint 1
+## Daily meetings Sprint 1 :thought_balloon:
 
 ### Daily meeting: 06/05/24 al 07/05/24:
 Nos comunicamos por WhatsApp para ver como íbamos avanzando con las tareas asignadas a cada uno. Volvimos a subir  el archivo de la IEEE830 a la main porque se encontraba dañado y no se podía abrir.
