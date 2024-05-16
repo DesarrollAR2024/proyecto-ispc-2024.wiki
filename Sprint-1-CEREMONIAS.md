@@ -21,6 +21,9 @@ Se comunican los errores encontrados por el equipo de Testing para poder solucio
 ### Daily meeting: 13/05/24:
 Se agrego la opción de ingresar cupones de descuento en la tienda, también se modifico la pagina de nosotros incluyendo capturas de pantalla de la aplicación móvil como así también el link de download de la APK.
 
+### Daily meeting: 14/05/24 al 15/05/24:
+Se ultimaron detalles pendientes para cumplir con los objetivos planteados en el sprint.
+
 ## Sprint Review 🕵️‍♂️
 
 10/05: Nos reunimos todos los miembros del equipo mediante videoconferencia para realizar la respectiva Ceremonia.
