@@ -80,7 +80,8 @@ Se Cargaron las nuevas Issues a Trabajar y se asignaron a los Equipos a trabajar
 Se verificaron las posibles mejoras a lo ya realizado. 
 
 
-### Daily meeting: 19/05/24 al 21/05/24: Trabajamos sobre la inclusiones y mejoras en la APP . 
+### Daily meeting: 19/05/24 al 21/05/24: 
+Trabajamos sobre la inclusiones y mejoras en la APP . 
 Se respaldo el trabajo realizado mediante la actualizacion de Android.
 Se desarrollaron y se agregaron mas preguntas a las categorias del Juego
 
@@ -90,10 +91,18 @@ Trabajamos sobre el popup de modo admin en el Sitio Web .
 Se desarrollaron las secciones Admin y Mejoras de las vistas de la Aplicacion, ademas de incorporar mas preguntas a las categias.
 
 
-### Daily meeting::
+### Daily meeting 27/05/24 al 30/05/24:
+Trabajamos sobre un sistema de recompensas en la APP . 
+Investigamos la posibiliadad de incluir publicidad en la misma o un aviso que linkee al sitio E-commerce de GAME MATE.
 
 
-### Daily meeting::
+
+### Daily meeting  31/05/24 al 02/05/24:
+Se ultimaron detalles de funcionamiento.
+Se arreglo el Perfil de Usuario y las opciones de configuracion.
+Agregamos diferenciacion en el Logeo de Usuario Comun y Admin al momento del logeo mediante popup con diferentes colores.
+Se definio el perfil admin de la App
+
 
 ##  Sprint Retrospectiva
 
