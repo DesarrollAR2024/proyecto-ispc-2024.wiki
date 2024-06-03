@@ -85,7 +85,8 @@ Se respaldo el trabajo realizado mediante la actualizacion de Android.
 Se desarrollaron y se agregaron mas preguntas a las categorias del Juego
 
 
-### Daily meeting: 23/05/24  al 26/0524 : Trabajamos sobre el popup de modo admin en el Sitio Web .
+### Daily meeting: 23/05/24  al 26/0524 : 
+Trabajamos sobre el popup de modo admin en el Sitio Web .
 Se desarrollaron las secciones Admin y Mejoras de las vistas de la Aplicacion, ademas de incorporar mas preguntas a las categias.
 
 
