@@ -74,18 +74,23 @@ Plataforma: meet
 ## Daily meetings Sprint 2 :
 
 
-### Daily meeting: 06/05/24 al 07/05/24:
+### Daily meeting Viernes 17/05/24 a las 20hs :
+Se Definieron los lineamientos a seguir en el Plannig. 
+Se Cargaron las nuevas Issues a Trabajar y se asignaron a los Equipos a trabajar en las diferentes secciones del desarrollo. 
+Se verificaron las posibles mejoras a lo ya realizado. 
 
 
-### Daily meeting: 08/05/24 al 09/05/24:
+### Daily meeting: 19/05/24 al 21/05/24: Trabajamos sobre la inclusiones y mejoras en la APP . 
+Se respaldo el trabajo realizado mediante la actualizacion de Android.
+Se desarrollaron y se agregaron mas preguntas a las categorias del Juego
 
 
-### Daily meeting: 11/05/24:
+### Daily meeting: 23/05/24  al 26/0524 : Trabajamos sobre el popup de modo admin en el Sitio Web .
+Se desarrollaron las secciones Admin y Mejoras de las vistas de la Aplicacion, ademas de incorporar mas preguntas a las categias.
 
 
-### Daily meeting: 13/05/24:
+### Daily meeting::
 
 
-### Daily meeting: 14/05/24 al 15/05/24:
-Se ultimaron detalles pendientes para cumplir con los objetivos planteados en el sprint.
+### Daily meeting::
 
