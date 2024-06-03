@@ -69,3 +69,23 @@ Duración: 1hs
 
 Plataforma: meet
 
+
+
+## Daily meetings Sprint 2 :
+
+
+### Daily meeting: 06/05/24 al 07/05/24:
+
+
+### Daily meeting: 08/05/24 al 09/05/24:
+
+
+### Daily meeting: 11/05/24:
+
+
+### Daily meeting: 13/05/24:
+
+
+### Daily meeting: 14/05/24 al 15/05/24:
+Se ultimaron detalles pendientes para cumplir con los objetivos planteados en el sprint.
+
