@@ -1,0 +1,28 @@
+# Sprint 3 
+
+## Sprint Planning Sprint 3 (06/06/24 al 14/06/24) 💭
+
+**06/06:** El equipo se reunió para llevar a cabo la planificación del Sprint 3, centrándose en las mejoras y finalizaciones tanto de la aplicación web como de la aplicación móvil.
+
+Durante la reunión, se revisaron detalladamente los requisitos y objetivos del proyecto, con énfasis en la implementación de mejoras específicas y la finalización de las funcionalidades acordadas. Se acordó trabajar en la integración de características clave, la resolución de errores y la preparación de los releases de ambas aplicaciones.
+
+Cada miembro del equipo se comprometió con tareas específicas, asegurando una distribución equitativa de responsabilidades y un avance eficiente en el proyecto.
+
+## Daily meetings Sprint 3 💭
+
+1. **Daily meeting: 07/06/24**
+    - Se definieron los lineamientos a seguir en el Sprint Planning.
+    - Se cargaron las nuevas tareas a trabajar y se asignaron a los equipos.
+    - Se verificaron las posibles mejoras a lo ya realizado.
+
+2. **Daily meeting: 08/06/24 al 09/06/24**
+    - Nos comunicamos por WhatsApp para revisar el avance de las tareas asignadas.
+    - Se resolvieron problemas de integración y se realizaron ajustes necesarios.
+
+3. **Daily meeting: 10/06/24**
+    - Se trabajó en la implementación y prueba de nuevas funcionalidades.
+    - Se realizaron correcciones y mejoras en la interfaz de usuario.
+
+4. **Daily meeting: 11/06/24 al 12/06/24**
+    - Se avanzó en la implementación del sistema de recompensas y se investigó la posibilidad de incluir publicidad.
+    - Se realizaron pruebas y ajustes necesarios en ambas aplicaciones.
