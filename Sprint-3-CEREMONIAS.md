@@ -26,3 +26,10 @@ Cada miembro del equipo se comprometió con tareas específicas, asegurando una 
 4. **Daily meeting: 11/06/24 al 12/06/24**
     - Se avanzó en la implementación del sistema de recompensas y se investigó la posibilidad de incluir publicidad.
     - Se realizaron pruebas y ajustes necesarios en ambas aplicaciones.
+
+5. **Daily meeting: 13/06/24 al 14/06/24**
+    - Se ultimaron detalles de funcionamiento.
+    - Se corrigieron errores y se realizaron ajustes finales en la configuración del perfil de usuario.
+    - Se definió y probó la diferenciación en el ingreso de usuarios y administradores.
+
+## Sprint Review 🕵️‍♂️
