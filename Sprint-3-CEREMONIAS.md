@@ -33,3 +33,37 @@ Cada miembro del equipo se comprometió con tareas específicas, asegurando una 
     - Se definió y probó la diferenciación en el ingreso de usuarios y administradores.
 
 ## Sprint Review 🕵️‍♂️
+
+**14/06:** Nos reunimos todos los miembros del equipo mediante videoconferencia para realizar la respectiva Ceremonia de Revisión del Sprint.
+
+- Realizamos una revisión de lo trabajado en el sprint hasta el momento.
+- Identificamos inconvenientes surgidos y realizamos propuestas para mejoras del producto.
+- Evaluamos el trabajo prioritario de cada integrante del equipo y verificamos si se cumplieron los objetivos.
+
+**Conclusión:**
+- Evaluamos el estado general del avance del producto y si se lograron los objetivos planteados.
+- Fomentamos la buena comunicación entre los integrantes del equipo para mejorar el desempeño en futuros proyectos.
+- **Este sprint marca la conclusión del proyecto, logrando la finalización y preparación para los releases finales de la aplicación web y la aplicación móvil.**
+
+## Sprint Retrospectiva
+
+Nos reunimos todos los miembros del equipo para realizar la respectiva ceremonia de retrospectiva, utilizando la técnica del barco de vela ⛵️.
+
+**Preguntas abiertas de respuesta:**
+
+⛵️ **⚓️ Ancla:** ¿Qué nos detiene?
+- Identificar y abordar los factores que obstaculizan el progreso.
+
+🦈 **🧊 Tiburón/Iceberg:** ¿A qué peligros u obstáculos nos enfrentamos?
+- Reconocer los desafíos y riesgos que podrían afectar el proyecto.
+
+💨 **Tailwind:** ¿Qué nos impulsa hacia adelante?
+- Reconocer los impulsores y factores positivos que contribuyen al progreso.
+
+🏝 **💰 Paraíso:** ¿Para qué metas o hitos estamos trabajando?
+- Clarificar y recordar los objetivos y metas a largo plazo del equipo.
+
+**Reflexiones finales:**
+- Este último sprint ha sido crucial para completar el proyecto con éxito.
+- Agradecemos el esfuerzo y la dedicación de todos los miembros del equipo.
+- Estamos emocionados de ver el impacto positivo de nuestro trabajo en los usuarios y clientes.
